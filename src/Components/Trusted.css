@@ -1,0 +1,81 @@
+.Trusted {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.Trusted {
+  width: 100%;
+  height: 100%;
+}
+
+.Blank {
+  width: 100%;
+  height: 15%;
+  background-color: rgb(255, 255, 255);
+}
+
+.Trust {
+  width: 100%;
+  height: 85%;
+  background-color: var(--gray);
+  font-size: 100%;
+  color: var(--purple);
+  margin-bottom: 7px;
+}
+
+.Boxing {
+  width: 90%;
+  height: 30%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 10%;
+
+  & h1 {
+    width: 40%;
+    font-size: 300%;
+    color: var(--purple);
+  }
+  & p {
+    font-size: 100%;
+    font-weight: bolder;
+  }
+}
+.Boxing2 {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.Box {
+  width: 30%;
+  height: 300px;
+  box-shadow: var(--shadow);
+  background-color: rgb(218, 218, 226);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding-left: 15px;
+
+  & a {
+    color: var(--green);
+    text-decoration-color: var(--grey);
+    font-weight: bold;
+  }
+
+  & img {
+    width: 50%;
+    height: 15vh;
+  }
+
+  & p {
+    font-size: 100%;
+    font-weight: bolder;
+  }
+}
